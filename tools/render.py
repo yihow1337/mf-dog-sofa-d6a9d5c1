@@ -355,10 +355,10 @@ def draw_face(img, rng):
               fill=(120, 80, 54, 180), width=5)
 
     # raised worried eyebrows (classic guilty look): little arcs above eyes
-    d.arc([1024 - 232, 486, 1024 - 96, 586], start=200, end=320,
-          fill=GOLD_SHADOW + (210,), width=12)
-    d.arc([1024 + 96, 486, 1024 + 232, 586], start=220, end=340,
-          fill=GOLD_SHADOW + (210,), width=12)
+    d.arc([1024 - 236, 470, 1024 - 92, 584], start=198, end=322,
+          fill=GOLD_SHADOW + (228,), width=14)
+    d.arc([1024 + 92, 470, 1024 + 236, 584], start=218, end=342,
+          fill=GOLD_SHADOW + (228,), width=14)
 
     # tiny nervous sweat bead near brow
     sb = Image.new("RGBA", img.size, (0, 0, 0, 0))
@@ -636,7 +636,7 @@ def render():
 
     # stray tufts: the smoking gun -- one on the nose bridge, one on an ear
     d = ImageDraw.Draw(bg)
-    fluff_puff(d, 1024, 790, 30, rng, lobes=5)     # perched on the nose bridge
+    fluff_puff(d, 1012, 804, 27, rng, lobes=5)     # perched right on the nose
     fluff_puff(d, 726, 740, 44, rng, lobes=6)      # caught on the left ear
 
     # downscale
